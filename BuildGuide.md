@@ -10,7 +10,7 @@ If you want to checkout the latest development version use
 
 https://github.com/rapla/rapla
 
-and read the [CheckingOutRapla](CheckingOutRapla.md).
+and read the [CheckingOutRapla](CheckingOutRapla).
 
 
 ## 2. Build Rapla: ##
