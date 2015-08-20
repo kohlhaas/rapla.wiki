@@ -1,6 +1,6 @@
 Steps to build rapla in [Eclipse](http://eclipse.org)  (4.2 or higher recommended)
 
-This build instructions refer to the latest version of rapla 1.7beta
+This build instructions refer to the latest version of rapla 1.8.x
 
 ## 1 Creating a new Project from git ##
   1. right click in the "perspective" and choose new/repository location url: <br> <code>https://github.com/rapla/rapla</code>
