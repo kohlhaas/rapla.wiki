@@ -8,7 +8,7 @@ Download the Source-Distribution
 
 If you want to checkout the latest development version use
 
-http://code.google.com/p/rapla/source/checkout
+https://github.com/rapla/rapla
 
 and read the [CheckingOutRapla](CheckingOutRapla.md).
 
