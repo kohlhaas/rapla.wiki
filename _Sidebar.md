@@ -1,6 +1,5 @@
   * [Home](Home)
   * [Installation](Installation)
-    * [Installation notes](Installation)
     * [Upgrading to 1.7](UpgradingTo1_7)
     * [Upgrading to 1.8](UpgradingTo1_8)
     * [TestingTheSimpsons](TestingTheSimpsons)
