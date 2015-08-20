@@ -1,4 +1,4 @@
-  * [Introduction](Introduction)
+  * [Home](Home)
   * [Installation](Installation)
     * [Installation notes](Installation)
     * [Upgrading to 1.7](UpgradingTo1_7)
