@@ -12,4 +12,4 @@ content that can be published under the above license.
 ### Acknowledgement ###
 
 Rapla includes free software developed from other organizations and third parties.
-For a complete list of all external libraries, take a look at [ThirdPartySoftware](ThirdPartySoftware.md)
+For a complete list of all external libraries, take a look at [ThirdPartySoftware](ThirdPartySoftware)

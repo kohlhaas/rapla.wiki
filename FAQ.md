@@ -26,7 +26,7 @@ The default username is admin with an empty password.
 
 ### How can I make an event editable by multiple users without granting admin rights ###
 
-See the page [permission\_modify](permission_modify.md) for an answer.
+See the page [permission\_modify](permission_modify) for an answer.
 
 ### Can I change the size of the granularity of the timscale from 15 minutes to another granularity? ###
 
@@ -118,7 +118,7 @@ If the 8443 port is already used on your server choose another one and restart r
 
 ### I use ssl with jetty and the newest Firefox displays an ssl error ###
 If you get the ErrorCode: ssl\_error\_weak\_server\_ephemeral\_dh\_key then
-follow the instructions in [ServerInstallation](ServerInstallation.md) and modify jetty.xml accordingly
+follow the instructions in [ServerInstallation](ServerInstallation) and modify jetty.xml accordingly
 
 ### I've downloaded Rapla but can't login after starting, the logins on your site don't work? ###
 

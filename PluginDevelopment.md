@@ -15,7 +15,7 @@ But lets get started in writing a Rapla plugin in Eclipse.
 ## Preparation: ##
 
 ### 1. Start eclipse and checkout the latest Rapla sources ###
-  * see [BuildingRaplaWithEclipse](BuildingRaplaWithEclipse.md) and follow step 1-3
+  * see [BuildingRaplaWithEclipse](BuildingRaplaWithEclipse) and follow step 1-3
 
 ### 2. Checkout the My Rapla project ###
   * see http://code.google.com/p/rapla/source/checkout for instructions to checkout rapla. Goto the repository view and checkout the plugins/demo\_plugin/trunk folder.

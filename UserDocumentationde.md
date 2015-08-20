@@ -4,6 +4,6 @@
 
 Sie finden eine ausführliche Einführungsdokumentation für Rapla 1.6.2 als PDF im [Rapla Handbuch](https://rapla.googlecode.com/svn/wiki/files/RaplaHandbuch.pdf)
 
-Es gibt einige [Tutorials](Tutorial.md) für häufige Aufgaben.
+Es gibt einige [Tutorials](Tutorial) für häufige Aufgaben.
 
-Es gibt eine Beschreibung der [Hauptansicht](Hauptansicht.md)
+Es gibt eine Beschreibung der [Hauptansicht](Hauptansicht)

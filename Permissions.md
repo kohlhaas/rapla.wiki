@@ -48,7 +48,7 @@ When you edit an existing event, you aren't allowed to modifiy certain appointme
 <br>
 <h2>Allowing multiple users to edit the same event</h2>
 
-See the page <a href='permission_modify.md'>permission_modify</a>
+See the page <a href='permission_modify'>permission_modify</a>
 <hr />
 Note: you can edit rights in 'resources and persons' pane.<br>
 Create or edit existing resource then in resource propeties edit proper rights to it.

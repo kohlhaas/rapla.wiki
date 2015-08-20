@@ -4,13 +4,13 @@
   * Many specific scheduling views besides the typical month-, week- and day calendars
   * Grouping of appointments in reservations and extensive appointment manipulation (repeating, exceptions)
   * Conflict-management
-  * Support for [periods](PeriodSupport.md)
+  * Support for [periods](PeriodSupport)
   * HTML Read-only month-,week- and day- view
   * pdf and ical export
   * Email notification on resource allocation
 
 ## Administration ##
-  * A fine-grained [permission model](Permissions.md). You can set who can access what, when and how.
+  * A fine-grained [permission model](Permissions). You can set who can access what, when and how.
   * Customizable resource-, person-, and event-types. You can create your own types, with their specific attributes. Create categories, model hierarchical organizations
 
 ## Installation ##

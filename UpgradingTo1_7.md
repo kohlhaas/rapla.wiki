@@ -23,7 +23,7 @@ Here's a summary of the most important changes:
   ** `Resource*.xml` files are now converted to propreties files instead of `Resource**.class` files
   * All server classes reside in server folders. In addition servletpages and the file and db storages are also server only classes. This allows for a better separation between client and server and compiler support to avoid usage of server code on client. Rapla builds to jars rapla.jar with all classes for the server and rapla-client.jar for the webclients.
   * The standalone mode now uses an embedded server (without ports)  as backend. This allows the use of webservice calls to the server (like the IcalExport2file), which were only available in client mode before. It also minimizes the differences when testing standalone and client mode.
-  * [ServerInstallation](ServerInstallation.md) and [DatabaseInstallation](DatabaseInstallation.md) are also updated to reflect all the changes so take a look.
+  * [ServerInstallation](ServerInstallation) and [DatabaseInstallation](DatabaseInstallation) are also updated to reflect all the changes so take a look.
 
 #### The Plugin api has changed significantly: ####
 
@@ -45,4 +45,4 @@ build.xml in the rapla folder will look for the plugin base directory (the paren
 plugin.includes=demo_plugin,occupationview_plugin
 ```
 
-The [Javadoc](http://rapla.googlecode.com/svn/trunk/javadoc/index.html), [DevelopersGuide](DevelopersGuide.md) are also updated to reflect all the changes so take a look.
+The [Javadoc](http://rapla.googlecode.com/svn/trunk/javadoc/index.html), [DevelopersGuide](DevelopersGuide) are also updated to reflect all the changes so take a look.

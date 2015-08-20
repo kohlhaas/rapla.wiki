@@ -4,7 +4,7 @@ copy simpsons-data.xml over existing data.xml
 Download the
 [simpsons-data.xml](https://rapla.googlecode.com/svn/wiki/files/simpsons-data.xml)
 
-Some Logins for the [ServerInstallation](ServerInstallation.md) are (The empty-login also works)
+Some Logins for the [ServerInstallation](ServerInstallation) are (The empty-login also works)
 
 |User:   |Password:|Roles:|
 |:-------|:--------|:-----|

@@ -1,5 +1,5 @@
 Upgrading to 1.8 could be done by replacing the rapla.war in your existing installation.
-You need rapla 1.7.5 at least for this. If your version is lower see [UpgradingTo1\_7](UpgradingTo1_7.md)
+You need rapla 1.7.5 at least for this. If your version is lower see [UpgradingTo1\_7](UpgradingTo1_7)
 
 In 1.8 all ids are replaced with unique UUIDS that are 64 bit random generated
 numbers to ensure uniqueness of a rapla resource.

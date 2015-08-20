@@ -12,20 +12,20 @@ In der Auswahl finden Sie alle Funktionen, die Rapla zur Verfügung stellt:
 
 ***"(1) Ressource/Person"***<br>
 Unter Diesem Icon finden Sie einen Überblick über die<br>
-im System vorhanden Ressourcen. Über den <a href='FilterDe.md'>Filter</a> können Sien nach bestimmten Ressourcen suchen.<br>
+im System vorhanden Ressourcen. Über den <a href='FilterDe'>Filter</a> können Sien nach bestimmten Ressourcen suchen.<br>
 Wenn sie eine Ressource anklicken dann wird in der Bearbeitungsansicht die Belegungen<br>
 dieser Angezeigt. Es ist auch möglich die Belegungen von mehreren Ressourcen gleichzeitig auszuwaehlen.<br>
-<b>Administratoren</b> können neue Ressourcen angelegen, Bestehende verwalten und löschen, siehe <a href='RessourcenVerwalten.md'>Ressourcen Verwalten</a>.<br>
+<b>Administratoren</b> können neue Ressourcen angelegen, Bestehende verwalten und löschen, siehe <a href='RessourcenVerwalten'>Ressourcen Verwalten</a>.<br>
 <br>
 <b>"(2) Veranstaltungstyp (nur Administrator)"</b><br>
 Wenn Sie auf dieses Icon klicken, werden alle Veranstaltungstypen aufgelistet.<br>
 Auch hier können Sie durch Auswahl ein oder mehrerer Veranstaltungstypen<br>
 die Anzeige der Veranstaltungen in der Bearbeitungsansicht beeinflussen.<br>
 <br>
-<b>"(3) <a href='Konflikte.md'>Konflikte</a>"</b> <br>
+<b>"(3) <a href='Konflikte'>Konflikte</a>"</b> <br>
 Konflikte möchten Sie vermeiden. Ab und zu entstehen aber welche, z.B. wenn zwei Personen zur gleichen Zeit denselben Raum reserviert haben. Die Konflikt-Ansicht bietet Ihnen die Möglichkeit, Konflikte zu erkennen und zu beseitigen.<br>
 <br>
-<b>"(4) <a href='KategorienDialog.md'>Kategorien</a> (nur Administrator)"</b><br>
+<b>"(4) <a href='KategorienDialog'>Kategorien</a> (nur Administrator)"</b><br>
 Kategorien können sehr flexibel eingesetzt werden. So ist es möglich, Vorlesungen und Seminare auf vielfältige Weise zu ordnen. Auch Ressourcen und Personen können so effektiv verwaltet werden.<br>
 <br>
 <b>"(5) Benutzer (nur Administrator)"</b><br>

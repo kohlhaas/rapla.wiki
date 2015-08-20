@@ -5,7 +5,7 @@ This installation is for the 1.8 version of Rapla for older Versions see the REA
 ## The Client/Server Mode ##
 
 Since version 0.10.2 Rapla server installation is very easy:
-Download the binary-distribution or build one with [BuildGuide](BuildGuide.md)
+Download the binary-distribution or build one with [BuildGuide](BuildGuide)
 
 You can start it with:
 ```
@@ -103,18 +103,18 @@ If the 8443 port is already used on your server choose another one and restart r
 
 ## Rapla in the cloud ##
 
-There is a deployment guide for cloud bees. [DeployingOnCloudBees](DeployingOnCloudBees.md)
+There is a deployment guide for cloud bees. [DeployingOnCloudBees](DeployingOnCloudBees)
 
-Its also tested with openshift [DeployingOnOpenshift](DeployingOnOpenshift.md)
+Its also tested with openshift [DeployingOnOpenshift](DeployingOnOpenshift)
 
 
 ## Installing into jboss ##
 
-For more information look  into [DeployingOnJBoss](DeployingOnJBoss.md)
+For more information look  into [DeployingOnJBoss](DeployingOnJBoss)
 
 ## Installing into tomcat ##
 
-For more information look  into [DeployingOnTomcat](DeployingOnTomcat.md)
+For more information look  into [DeployingOnTomcat](DeployingOnTomcat)
 
 ## Installing into another servlet container ##
 
@@ -150,7 +150,7 @@ See http://www.eclipse.org/jetty/ for more information
             <Set name="port"><SystemProperty name="jetty.port" default="8051"/></Set>
 ```
 
-2. look in the troubleshooting faq under [FAQ](FAQ.md)
+2. look in the troubleshooting faq under [FAQ](FAQ)
 
 3. Post a question to rapla-developers@lists.sourceforge.net
 

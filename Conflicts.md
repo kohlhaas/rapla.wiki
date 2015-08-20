@@ -7,7 +7,7 @@ Note that the two conflicts shown here refer to the same resource/time. That is 
 
 Right click on the conflict entry and choose edit to open an appropriate working dialog to change the event that cause the conflict. You can also resolve the conflict by dragging the event in the view.
 
-You can prevent conflict creation explicitly by changing the [Permissions](Permissions.md) for the resources.
+You can prevent conflict creation explicitly by changing the [Permissions](Permissions) for the resources.
 
 
 ***Note:***Since version 0.10.2 only current conflicts shown, i.e. if at least one of the two dates involved ends after the current date.

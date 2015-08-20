@@ -16,4 +16,4 @@ Ein Klick auf "Neue Kategorie" erstellt eine neue Kategorie. Sie können den ent
 
 
 ## Kategorien verwenden ##
-Wie Sie Kategorien verwenden, erfahren Sie auf der Seite für [dynamische Typen](DynamischeTypen.md).
+Wie Sie Kategorien verwenden, erfahren Sie auf der Seite für [dynamische Typen](DynamischeTypen).

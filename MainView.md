@@ -24,4 +24,4 @@ In the function selection area you will find all the available Rapla functions. 
 
 
 In the bottom left corner youl find the confict view.
-Conflicts are something you would like to avoid, but from time to time conflicts develop such when two persons reserved the same room for the same period. The conflict view offers means of recognizing and eliminating conflicts. More information under [Conflicts](Conflicts.md)
+Conflicts are something you would like to avoid, but from time to time conflicts develop such when two persons reserved the same room for the same period. The conflict view offers means of recognizing and eliminating conflicts. More information under [Conflicts](Conflicts)

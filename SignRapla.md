@@ -18,6 +18,6 @@ uncomment and edit build.propterties ( build.properties.template if you have not
 #keystore.password=secret
 ```
 
-Then  build rapla with the build script (you may need to set JAVA\_HOME), following [BuildGuide](BuildGuide.md)
+Then  build rapla with the build script (you may need to set JAVA\_HOME), following [BuildGuide](BuildGuide)
 
 If you don't want to sign rapla without building you need to sign all jars in webapp/rapla.war in the webclient folder (unzip/sign jars/zip)
