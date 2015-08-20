@@ -42,11 +42,11 @@ FILE: src/org/rapla/MyResources.xml
 ```
 
 This resource file overwrites the entries of its parent.
-See also [TranslatingRapla](TranslatingRapla.md).
+See also [TranslatingRapla](TranslatingRapla).
 
 The big calender-icon will be replaced by the refresh-icon (I know this doesn't make sense) and the small license-info on the login dialog will be replaced by your own text.
 
-To include My Resources you need to [Rebuild](Rebuild.md) and add the following entry in
+To include My Resources you need to [Rebuild](Rebuild) and add the following entry in
 rapla.xconf..
 ```
 <rapla-config>
