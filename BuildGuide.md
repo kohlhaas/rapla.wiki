@@ -27,7 +27,7 @@ build.bat  (Win)
 
 
 Calling build with no arguments will create a Binary-Distribution
-in the sub-folder dist. There you will find the scripts to start rapla. (see [Installation](Installation.md))
+in the sub-folder dist. There you will find the scripts to start rapla. (see [Installation](Installation))
 
 
 You can call build with different arguments:
