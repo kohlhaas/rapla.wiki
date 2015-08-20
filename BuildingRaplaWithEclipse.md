@@ -32,5 +32,5 @@ This build instructions refer to the latest version of rapla 1.8.x
 </li><li>Click on JRE-Tab and choose run in same JRE as Workspace<br>
 </li><li>Now you can press Run to start the build. You find the version in the dist/rapla-binary-{version} folder.<br>
 </li><li>Eclipse will create a shortcut to the build process in the toolbar (The green arrow with toolbox). So you can just click <code>Rapla build.xml</code>  to start the build a second time.<br>
-</li><li>See <a href='BuildGuide.md'>BuildGuide</a> for more information regarding the build process<br>
+</li><li>See <a href='BuildGuide'>BuildGuide</a> for more information regarding the build process<br>
 </li><li>Build a distribution so so you can test the applet and webstart mode.
