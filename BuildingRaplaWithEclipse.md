@@ -2,21 +2,11 @@ Steps to build rapla in [Eclipse](http://eclipse.org)  (4.2 or higher recommende
 
 This build instructions refer to the latest version of rapla 1.7beta
 
-## 1a) Creating a new Project from SVN ##
-  1. Download install a SVN Plugin for eclipse ([subversive](http://www.eclipse.org/subversive/downloads.php) or [subclipse](http://subclipse.tigris.org/))
-  1. click on the "SVN Repository Exploring Perspective" Icon in the left sidebar.
-  1. right click in the "perspective" and choose new/repository location url: <br> <code>http://rapla.googlecode.com/svn/</code>
+## 1 Creating a new Project from git ##
+  1. right click in the "perspective" and choose new/repository location url: <br> <code>https://github.com/rapla/rapla</code>
 <ol><li>open repository and right-click on trunk<br>
 </li><li>select "checkout"<br>
 </li><li>click finish, wait for svn and continue with 2.</li></ol>
-
-<h2>1b) Creating a new Project from the src-distribution</h2>
-
-<ol><li>Unzip the source-distribution to a temporary folder<br>
-</li><li>Select File/Import/Existing Projects into Workspace<br>
-</li><li>choose the rapla-source- folder<br>
-</li><li>Click finish<br>
-</li><li>Click finish, wait for the import and continue with 2.</li></ol>
 
 <h2>2) Running/Debugging/Testing Rapla directly in eclipse</h2>
 
