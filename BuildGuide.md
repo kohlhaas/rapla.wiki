@@ -4,7 +4,7 @@
 ## 1. Get the source: ##
 
 Download the Source-Distribution
-[Downloads](Downloads.md)
+[Downloads](Downloads)
 
 If you want to checkout the latest development version use
 
