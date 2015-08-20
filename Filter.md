@@ -14,25 +14,25 @@ By default, all resourcetypes are checked, which stands for: Every resource is s
 
 Note: if the resource-type is checked, but there is no matching resource, then the resource-type won't show up in the list
 
-You can create special constraints for each resource-type with the button **"new rule for"**.
+You can create special constraints for each resource-type with the button ***"new rule for"***.
 Choose an attribute from the list for which you want to set the constraints. Thereupon a new filterrule
 will be created. The rules differ deppending on the attribute-type:
 
-  * If the attribute is a number, you can select between **"larger than"**, **"equals"** and **"smaller than"**.
+  ** If the attribute is a number, you can select between **"larger than"**, **"equals"** and **"smaller than"***.
   * If the attribute is a text, you can specify a string that should be contained.
   * If the attribute is a category, a list or a tree (if there are sub-categories) will be displayed. The filter will match the selected category and all subcategories. In the example above the selected category for the attribute room-type is bar.
 
-If you press on **"new rule for"** again and choose another attribut, the two constraints will
-be combined with **"AND"**, that means only resources that match both constraints pass the filter.
+If you press on ***"new rule for"*** again and choose another attribut, the two constraints will
+be combined with ***"AND"***, that means only resources that match both constraints pass the filter.
 
 If you choose the same attribute twice, both constraint will be combined with
-**"OR"**: Ressources will path the filter, if at least one of the constraints is matched,
+***"OR"***: Ressources will path the filter, if at least one of the constraints is matched,
 
 
-A click on **"apply"** applies your settings to the list visible in the background, but the filter-dialog will  stay visible, so you can further adjust the filter.
+A click on ***"apply"*** applies your settings to the list visible in the background, but the filter-dialog will  stay visible, so you can further adjust the filter.
 
-A click on **"OK"** applies the settings and closes the Dialog.
-**"Save"**saves the settings for future sessions.
+A click on ***"OK"*** applies the settings and closes the Dialog.
+***"Save"***saves the settings for future sessions.
 
 
 ## event filters ##

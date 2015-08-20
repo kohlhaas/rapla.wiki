@@ -1,6 +1,6 @@
 # PROJEKTSKIZZE „RAPLA GOES DHBW“ #
 
-**Auftraggeber:** RAPLA-Team der DHBW Karlsruhe<br><br><b>Auftragnehmer:</b> MWI-Projekt-Teilnehmer Jahrgang 2009<br>
+***Auftraggeber:*** RAPLA-Team der DHBW Karlsruhe<br><br><b>Auftragnehmer:</b> MWI-Projekt-Teilnehmer Jahrgang 2009<br>
 <br>
 <b>Projekt-Betreuer:</b> Christopher Kohlhaas (Projektleiter RAPLA, Köln), Daniel Stöck (ehemaliger Projektteilnehmer 2010), Roland Küstermann, Dietmar Ratz<br>
 <br>

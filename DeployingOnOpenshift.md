@@ -25,7 +25,7 @@ wget https://repo1.maven.org/maven2/mysql/mysql-connector-java/5.1.34/mysql-conn
 ```
   1. Configure git for update replace rapla.git with YOUR\_APPLICATION\_NAME.git
 ```
-git --git-dir git/rapla.git config remote.origin.fetch 'refs/heads/*:refs/heads/*'
+git --git-dir git/rapla.git config remote.origin.fetch 'refs/heads/**:refs/heads/**'
 ```
   1. redeploy the application via web interface or in the ssh shell
 ```
@@ -43,7 +43,7 @@ rhc ssh YOUR_APPLICATION_NAME (in my case rapla)
 ```
   1. If not done via initial setup set git config (replace rapla.git with YOUR\_APPLICATION\_NAME.git)
 ```
-git --git-dir git/rapla.git config remote.origin.fetch 'refs/heads/*:refs/heads/*'
+git --git-dir git/rapla.git config remote.origin.fetch 'refs/heads/**:refs/heads/**'
 ```
   1. Sync with github original
 ```

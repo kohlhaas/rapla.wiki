@@ -29,7 +29,7 @@ Create a new resource-file and set Rapla Resources as parent. Example:
 ```
 FILE: src/org/rapla/MyResources.xml
 
-<?xml version="1.0" encoding="utf-8"?><!--*- coding: utf-8 -*-->
+<?xml version="1.0" encoding="utf-8"?><!--**- coding: utf-8 -**-->
 <!DOCTYPE resources SYSTEM "components/xmlbundle/resources.dtd">
 <resources default="en" parent="org.rapla.RaplaResources">
   <entry key="icon.calendarUC">

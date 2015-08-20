@@ -10,7 +10,7 @@ In der Fußzeile wird der Name des gerade aktiven Benutzers eingeblendet. Eventu
 
 In der Auswahl finden Sie alle Funktionen, die Rapla zur Verfügung stellt:
 
-**"(1) Ressource/Person"**<br>
+***"(1) Ressource/Person"***<br>
 Unter Diesem Icon finden Sie einen Überblick über die<br>
 im System vorhanden Ressourcen. Über den <a href='FilterDe.md'>Filter</a> können Sien nach bestimmten Ressourcen suchen.<br>
 Wenn sie eine Ressource anklicken dann wird in der Bearbeitungsansicht die Belegungen<br>

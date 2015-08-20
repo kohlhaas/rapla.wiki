@@ -16,7 +16,7 @@ import org.rapla.framework.RaplaContext;
 import org.rapla.framework.RaplaException;
 import org.rapla.framework.StartupEnvironment;
 import org.rapla.framework.logger.ConsoleLogger;
-/** Simple demonstration for connecting your app and importing some users. See sources*/
+/*** Simple demonstration for connecting your app and importing some users. See sources**/
 public class RaplaConnectorTest
 {
     public static void main(String[] args) {

@@ -10,6 +10,6 @@ Right click on the conflict entry and choose edit to open an appropriate working
 You can prevent conflict creation explicitly by changing the [Permissions](Permissions.md) for the resources.
 
 
-**Note:**Since version 0.10.2 only current conflicts shown, i.e. if at least one of the two dates involved ends after the current date.
+***Note:***Since version 0.10.2 only current conflicts shown, i.e. if at least one of the two dates involved ends after the current date.
 
-**Note:** The number of conflicts is indicated directly under the conflict-Icon in the left-panel. If you see (0), you don't need to open the conflict overview, since it will be empty.
+***Note:*** The number of conflicts is indicated directly under the conflict-Icon in the left-panel. If you see (0), you don't need to open the conflict overview, since it will be empty.

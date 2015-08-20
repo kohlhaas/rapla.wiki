@@ -2,8 +2,8 @@ This installation is tested with jboss-eap-6.1 it requires rapla 1.7.3 or later.
 
   1. Go to the management console in jboss
   1. Add a datasource
-    * Set name to **`rapladb`**
-    * And jndiname to **`java:jboss/datasources/rapladb`**
+    ** Set name to **`rapladb`***
+    ** And jndiname to **`java:jboss/datasources/rapladb`***
     * you can choose the default h2 database with a connection url like the following
 ```
     jdbc:h2:file:${jboss.server.data.dir}${/}rapla

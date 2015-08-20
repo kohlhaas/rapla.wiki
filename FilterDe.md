@@ -4,13 +4,13 @@ Ein Klick auf den "Filter"-Button über dem linken Ausmahlbaum zeigt diesen Dial
 
 ![https://rapla.googlecode.com/svn/wiki/files/filter.png](https://rapla.googlecode.com/svn/wiki/files/filter.png)
 
-**"Dieser Filter zeigt nur Laptops mit mehr als 200 MB Speicher und Hörsäle oder Seminarräume
-mit mehr als 25 Sitzplätzen an"**
+****"Dieser Filter zeigt nur Laptops mit mehr als 200 MB Speicher und Hörsäle oder Seminarräume
+mit mehr als 25 Sitzplätzen an"****
 
 Mit den Checkboxen können Sie markieren, welche Ressourcentypen
 berücksichtigt werden sollen.
 
-Speziellere Einschränkungen werden mit Hilfe des Schalters **"neue Regel für"** vorgenommen.
+Speziellere Einschränkungen werden mit Hilfe des Schalters ***"neue Regel für"*** vorgenommen.
 Wählen Sie aus der nun angezeigten Liste ein Attribut aus, für das Sie Einschränkungen angeben wollen.
 Daraufhin wird eine neue Filterregel angelegt. Die Filterregel unterscheidet sich je nach Attribut:
 
@@ -18,18 +18,18 @@ Daraufhin wird eine neue Filterregel angelegt. Die Filterregel unterscheidet sic
   * Bei Textfeldern, können Sie den zu enthaltenden Text angeben.
   * Bei Kategorien erscheint eine Liste oder ein Baumauswahl, wenn Unterkategorien existieren (z.B. der Institutshierarchie). Eine Beschreibung von Kategorien finden Sie auf der Seite Kategorien.
 
-Drücken Sie nochmal auf **"neue Regel für"** und wählen ein anderes Attribut aus, dann werden
-die beiden erzeugten Filter mit **und** verknüpft, das heißt es werden nur Ressourcen angezeit, die
+Drücken Sie nochmal auf ***"neue Regel für"*** und wählen ein anderes Attribut aus, dann werden
+die beiden erzeugten Filter mit ***und*** verknüpft, das heißt es werden nur Ressourcen angezeit, die
 beide Einschränkungen erfüllen.
 
 Wählen Sie das gleiche Attribut zweimal aus, dann werden die beiden
-Einschränkungen mit **oder** verknüpft: Es werden Ressourcen
+Einschränkungen mit ***oder*** verknüpft: Es werden Ressourcen
 angezeigt, bei denen mindestens eine der angegenene Einschränkungen erfüllt ist.
 
 
-Ein Klick auf **"Übernehmen"** übernimmt Ihre Einstellungen, die im Hintergrund sichtbare Liste wird entsprechend angepasst, das Dialogfeld bleibt allerdings sichtbar, so daß Sie weitere Einstellungen vornehmen können.
+Ein Klick auf ***"Übernehmen"*** übernimmt Ihre Einstellungen, die im Hintergrund sichtbare Liste wird entsprechend angepasst, das Dialogfeld bleibt allerdings sichtbar, so daß Sie weitere Einstellungen vornehmen können.
 
-Drücken Sie auf **"OK"** um die Einstellungen zu übernehmen und den Dialog zu schließen
+Drücken Sie auf ***"OK"*** um die Einstellungen zu übernehmen und den Dialog zu schließen
 
 Wenn ein Filter für Ressourcen aktiviert wurde sehen Sie ein geändertes Filter Icon links neben dem Ressourcen Überpunkt.
 

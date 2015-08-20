@@ -1,9 +1,9 @@
 [![](https://rapla.googlecode.com/svn/wiki/files/projekt_header.jpg)](http://code.google.com/p/rapla/wiki/project?ts=1327669762&updated=project)
 ## The Hall of Fame represents the results of the project achievements of students from the Cooperative State University Karlsruhe. ##
 
-**See the project:** [german project-abstract](http://code.google.com/p/rapla/wiki/project?ts=1327669762&updated=project)
+***See the project:*** [german project-abstract](http://code.google.com/p/rapla/wiki/project?ts=1327669762&updated=project)
 
-| **person/group** | **application** |
+| ***person/group** | **application*** |
 |:-----------------|:----------------|
 | Roland Küstermann | project management |
 | Tobias Klumpp,<br> Robert Hoppe<table><thead><th>Development of an optimized web view for mobile devices, <br>which has been realized with modern technologies such as HTML5 and the jQuery mobile framework. <br>The focus was to enable a plattform independent use for mobile operating systems like iOS, <br>Android and Windows Phone 7.</th></thead><tbody>

@@ -26,4 +26,4 @@ Replace whitespace in email adress with @ (SPAM protection)
   * Christiane Kühn  (our first user and beta-tester.)
   * All participants of the first and second software-technology practical course
 
-**Subscribing to Rapla-developers:** https://lists.sourceforge.net/lists/listinfo/rapla-developers
+***Subscribing to Rapla-developers:*** https://lists.sourceforge.net/lists/listinfo/rapla-developers

@@ -55,7 +55,7 @@ set PATH=%PATH%:c:\Programme\Java\jre6\bin
 > (Windows)
 
 
-### I got the **"java.lang.OutOfMemoryError: Java heap space"** Error! ###
+### I got the ***"java.lang.OutOfMemoryError: Java heap space"*** Error! ###
 
 This error happens when there is many events (data.xml > 900Ko).
 Before starting RAPLA, indicate a bigger maximum heap size.
