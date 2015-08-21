@@ -2,7 +2,7 @@
 
 ## Requirements: ##
 
-You need JAVA: JRE 1.6 at least (1.8 recommended). You can download it from [java.com|http://www.java.com/download/]
+You need JAVA: JRE 1.6 at least (1.8 recommended). You can download it from http://www.java.com/download/
 
   * The SDK works for the binary and source distribution but is very large (>50 MB)
   * The JRE will only work for the binary distribution (Compiler missing) but is much smaller (30MB)
