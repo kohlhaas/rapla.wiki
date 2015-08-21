@@ -1,4 +1,4 @@
-![https://rapla.googlecode.com/svn/wiki/files/gnu.jpg](https://rapla.googlecode.com/svn/wiki/files/gnu.jpg)
+![GPL 3.0](http://www.gnu.org/graphics/heckert_gnu.png)
 
 Rapla is licensed under the GNU General Public license GPL.
 See the complete license on [gnu.org](http://www.gnu.org/licenses/gpl-3.0.html)
