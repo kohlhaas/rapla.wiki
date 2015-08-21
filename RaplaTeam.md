@@ -3,8 +3,8 @@ Replace whitespace in email adress with @ (SPAM protection)
 
   * Christopher Kohlhaas  (project manager, developer)
   * Bob Jordaens (implementation and developments for hospitals, general support and translation to dutch)
-  * The DHBW Karlsruhe see the [Hall of Fame](http://code.google.com/p/rapla/wiki/HallofFame)
-  * Marcello Kutzner  see  the [german documentation guide](https://rapla.googlecode.com/svn/wiki/files/RaplaHandbuch.pdf)
+  * The DHBW Karlsruhe see the [Hall of Fame](HallofFame)
+  * Marcello Kutzner  see  the [german documentation guide](files/RaplaHandbuch.pdf)
   * Many unnamed from rapla-developers list
 
 ### Emeritus Developers: ###
