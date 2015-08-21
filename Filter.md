@@ -4,8 +4,7 @@ With a filter you can determine, which event, resources or persons should be vis
 
 A click on the "Filter"-Button over the resourcelist shows the following dialog:
 
-![https://rapla.googlecode.com/svn/wiki/files/filter.png](https://rapla.googlecode.com/svn/wiki/files/filter.png)
-
+![filter](files/filter.png)
 > ''This filter shows only rooms of type bar with more than  seats and lecturers with a forename that contains "Hom"''
 
 By default, all resourcetypes are checked, which stands for: Every resource is shown and noone is filtered out. You have two possibilities to further constraint the view:
