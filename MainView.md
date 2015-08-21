@@ -2,7 +2,7 @@
 
 After you've logged in at Rapla, you will arrive at the main window.
 
-![https://rapla.googlecode.com/svn/wiki/files/hauptansicht2.png](https://rapla.googlecode.com/svn/wiki/files/hauptansicht2.png)
+![main view](files/hauptansicht2.png)
 
 The main view is divided into three parts: The menu area, the selection area on the left side, and the the large calendar area in the center.
 

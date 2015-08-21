@@ -1,7 +1,7 @@
 # Conflict overview #
 Conflicts arise whenever two meetings are scheduled for the same date or using the same resources (e.g. areas or computer, etc..). In the example here, two meetings want at the same time the test resource, which will not function naturally:
 
-![https://rapla.googlecode.com/svn/wiki/files/conflicts.png](https://rapla.googlecode.com/svn/wiki/files/conflicts.png)
+![conflict view](files/conflicts.png)
 
 Note that the two conflicts shown here refer to the same resource/time. That is because the user that is logged in has administrator rights, and sees the conflicts from the perspective of all "conflict parties". A normal user would only see one line.
 
