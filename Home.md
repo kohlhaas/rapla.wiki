@@ -1,5 +1,9 @@
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=qHbeIQhRYGA' target='_blank'><img src='http://img.youtube.com/vi/qHbeIQhRYGA/0.jpg' width='425' height=344 /></a>
 
+Rapla is a flexible multi-user resource and event management system. The primary target of the program was universities. It allows coordination beetween the lectures and the administration.
+
+It started as simple room booking software at the [Institute of Computer Science](http://www.informatik.uni-bonn.de/) in Bonn in 2000 but it has evolved into a fully configurable framework for event and resource management.
+
 ## Scheduling ##
   * Many specific scheduling views besides the typical month-, week- and day calendars
   * Grouping of appointments in reservations and extensive appointment manipulation (repeating, exceptions)
