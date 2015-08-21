@@ -2,7 +2,7 @@
 
 ## Rapla Dokumentation (deutsche Seite) ##
 
-Sie finden eine ausführliche Einführungsdokumentation für Rapla 1.6.2 als PDF im [Rapla Handbuch](https://rapla.googlecode.com/svn/wiki/files/RaplaHandbuch.pdf)
+Sie finden eine ausführliche Einführungsdokumentation für Rapla 1.6.2 als PDF im [Rapla Handbuch](files/RaplaHandbuch.pdf)
 
 Es gibt einige [Tutorials](Tutorial) für häufige Aufgaben.
 
