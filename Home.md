@@ -29,7 +29,7 @@ It started as simple room booking software at the [Institute of Computer Science
 ## Supported platforms: ##
 
   * Linux
-  * Windows XP,7,8
+  * Windows XP,7,8,10
   * MacOS X
 
 
