@@ -24,7 +24,7 @@ rapla.sh
 ```
 rapla.bat
 ```
-> (vista/7)
+> (windows)
 
 ```
 call rapla.bat
