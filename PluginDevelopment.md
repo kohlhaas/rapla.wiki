@@ -3,7 +3,7 @@ At the moment of writing there are 11 standard plugins in the Rapla-distribution
 and we've developed some more specific for our university.
 
 We introduced the plugin concept into Rapla, so that
-other devoloper can extend Rapla for their needs
+other developers can extend Rapla for their needs
 and have the possibility to share their extensions with other users
 without breaking too much of the Rapla framework.
 
@@ -15,14 +15,15 @@ But lets get started in writing a Rapla plugin in Eclipse.
 ## Preparation: ##
 
 ### 1. Start eclipse and checkout the latest Rapla sources ###
-  * see [BuildingRaplaWithEclipse](BuildingRaplaWithEclipse) and follow step 1-3
+  * See [BuildingRaplaWithEclipse](BuildingRaplaWithEclipse) and follow step 1-3
 
 ### 2. Checkout the My Rapla project ###
-  * see http://code.google.com/p/rapla/source/checkout for instructions to checkout rapla. Goto the repository view and checkout the plugins/demo\_plugin/trunk folder.
+  * https://github.com/rapla/myrapla
+  * See [CheckingOutRapla](CheckingOutRapla) for instructions to checkout Rapla. Go to the repository view and checkout the plugins/demo\_plugin/trunk folder.
 
 ### 3. Now run Rapla with My Rapla on the classpath ###
   * Rightclick on `org.rapla.bootstrap.RaplaStandaloneLoader` and select Run to Rapla without plugin and to create a run entry
-  * now close Rapla right click again and select Run As/Run
+  * Now close Rapla right click again and select Run As/Run
   * Click on the classpath tab than add the demo\_plugin project to the User Entries
   * Click run to start Rapla with demo\_plugin on the classpath
 
@@ -45,7 +46,7 @@ This file is automaticaly created by the build file in the demo\_plugin project.
 The Plugin class must implement the
 [PluginDescriptor Interface](http://rapla.googlecode.com/svn/trunk/javadoc/org/rapla/framework/PluginDescriptor.html)
 
-When the Rapla system start it calls all `provideService` methods of all Plugin Descripors.
+When the Rapla system start it calls all `provideService` methods of all Plugin Descriptors.
 
 So this is the place where you tell Rapla what extension the plugin provides. Lets take a look at MyPlugin.java
 
@@ -70,7 +71,7 @@ public void provideServices(ClientServiceContainer container, Configuration conf
 
 ```
 
-The if condition at the beginnig of the provide Service method only adds the extensions if the plugin is enabled.
+The if condition at the beginning of the provide Service method only adds the extensions if the plugin is enabled.
 
 The first extension is a resource bundle extension, it adds translations for the demo plugin to the rapla system.
 
