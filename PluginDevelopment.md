@@ -1,3 +1,7 @@
+This guide is for 1.8 Version of Rapla. Rapla 2.0 will have a new plugin api.
+Started a documentation on  [PluginDevelopment_2.0]
+
+
 Rapla joins the plugin hype. Version 1.0 comes with its own plugin API.
 At the moment of writing there are 11 standard plugins in the Rapla-distribution
 and we've developed some more specific for our university.
