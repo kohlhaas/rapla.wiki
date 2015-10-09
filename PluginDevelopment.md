@@ -1,5 +1,5 @@
 This guide is for 1.8 Version of Rapla. Rapla 2.0 will have a new plugin api.
-Started a documentation on  [PluginDevelopment_2.0]
+Started an experimental documentation for 2.0 [here](PluginDevelopment_2.0).
 
 
 Rapla joins the plugin hype. Version 1.0 comes with its own plugin API.
