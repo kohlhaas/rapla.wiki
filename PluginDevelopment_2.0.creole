@@ -1,6 +1,6 @@
 Some hints to get started in 2.0
-Extension Points
-=
+
+# Extension Points
 
 look for the extension points in
 
@@ -13,10 +13,9 @@ Exmaple:
 
 in org.rapla.server.servletpages.RaplaStatusPageGenerator
 
-@Extension(provides = RaplaPageExtension.class,id="server")
-
+{{{@Extension(provides = RaplaPageExtension.class,id="server")}}}
 adds a page that is available under http://localhost:8051/rapla?page=server
-`
+{{{
 @Extension(provides = RaplaPageExtension.class,id="server")
 public class RaplaStatusPageGenerator implements RaplaPageExtension {
     RaplaResources m_i18n;
@@ -26,7 +25,12 @@ public class RaplaStatusPageGenerator implements RaplaPageExtension {
     }
 
     public void generatePage( ServletContext context, HttpServletRequest request, HttpServletResponse response ) throws IOException {
-`
+       ... Page generation code here
+    }
+}
+}}}
+
+
 
 and in org.rapla.server.internal.RaplaStatusEntry
 
