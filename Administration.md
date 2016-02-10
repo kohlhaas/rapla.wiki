@@ -3,3 +3,4 @@
   * [PeriodSupport](PeriodSupport)
   * [Permissions and groups](Permissions)
   * [Changing resource- and event colors](ChangingResourceColors)
+  * [Configuring Tables](TableConfiguration)

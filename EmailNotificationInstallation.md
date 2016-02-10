@@ -15,3 +15,4 @@ A user can subscribe for one or more resource. When someone creates, modifies or
   * UseSSl: checked
   * Mailport: 465
   * Username/Password: Your googlemail/username/password
+  * activate less secure apps for your account under https://www.google.com/settings/security/lesssecureapps

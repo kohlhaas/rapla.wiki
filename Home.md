@@ -29,7 +29,7 @@ It started as simple room booking software at the [Institute of Computer Science
 ## Supported platforms: ##
 
   * Linux
-  * Windows XP,7,8
+  * Windows XP,7,8,10
   * MacOS X
 
 
@@ -39,5 +39,4 @@ It started as simple room booking software at the [Institute of Computer Science
 http://rapla-rapla.rhcloud.com/rapla
 
 admin (empty password)
-<a href='Hidden comment: 
-'></a>
+

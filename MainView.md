@@ -18,10 +18,10 @@ In the function selection area you will find all the available Rapla functions. 
 
 (4) With the date selection you can change into another calendar week, by entering a new date or clicking on the left or right arrows.
 
-(5) The view selection lets you switcht between the different views in rapla, like month, week, day, resource/day or table view.
+(5) The view selection lets you switch between the different views in rapla, like month, week, day, resource/day or table view.
 
 (6) in the calendar field you can create new events, change existing ones and change the allocation of resources.
 
 
-In the bottom left corner youl find the confict view.
+In the bottom left corner you'll find the conflict view.
 Conflicts are something you would like to avoid, but from time to time conflicts develop such when two persons reserved the same room for the same period. The conflict view offers means of recognizing and eliminating conflicts. More information under [Conflicts](Conflicts)
