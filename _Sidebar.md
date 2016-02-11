@@ -29,6 +29,7 @@
     * [BuildGuide](BuildGuide)
     * [SignRapla](SignRapla)
     * [BuildingRaplaWithEclipse](BuildingRaplaWithEclipse)
+    * [BuildingRaplaWithIntellij 2.0](BuildingRaplaWithIntellij)
     * [InteractingWithTheServer](InteractingWithTheServer)
     * [PluginDevelopment](PluginDevelopment)
   * [Mailing List](https://lists.sourceforge.net/lists/listinfo/rapla-developers)
