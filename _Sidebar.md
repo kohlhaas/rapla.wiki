@@ -20,6 +20,7 @@
       * [PeriodSupport](PeriodSupport)
       * [Permissions and groups](Permissions)
       * [Changing resource- and event colors](ChangingResourceColors)
+      * [Configuring Tables](TableConfiguration)
   * [Anwender-Dokumentation (deutsch)](UserDocumentationde)
     * [Handbuch](https://rapla.googlecode.com/svn/wiki/files/RaplaHandbuch.pdf)
     * [Video Tutorials](Tutorial)
