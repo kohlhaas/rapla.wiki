@@ -2,7 +2,7 @@ To build and run the latest Rapla version (2.0alpha and later) with intellij
 you need to do the following. Download and install the latest intellij (community or ultimate)
 Start intellij and import a new project from github with the following settings:
 
-{{{https://github.com/rapla/rapla.git}}}
+https://github.com/rapla/rapla.git
 
 
 ![BuildingRaplaWithIntellij](files/intellij1.png)
