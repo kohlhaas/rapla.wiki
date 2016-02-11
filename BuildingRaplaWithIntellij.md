@@ -1,0 +1,1 @@
+![BuildingRaplaWithIntellij](files/intellij1.png)
