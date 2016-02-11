@@ -2,7 +2,7 @@ Customizing the table views
 
 Note: You need Rapla 1.8.5 or higher for this
 
-Say, you want to add new Column with a custom value to the appointment table. You can do this without modifing the Rapla codebase. The following example explains how to add a custom attribute in our event types with the name "My Attribute" as a seperate column.
+The following example explains how to add a custom attribute in our event types with the name "My Attribute" as a seperate column to the appointment table.
 
 First we open the tableview plugin options and add a new column to the appointment table by renaming one of the unnamed columns to "myColumn" and insert them into the appointment table.
 
