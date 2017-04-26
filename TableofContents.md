@@ -36,6 +36,7 @@
     * [CustomizingIconsAndTexts](CustomizingIconsAndTexts)
     * [PluginDevelopment](PluginDevelopment)
     * [TranslatingRapla](TranslatingRapla)
+    * [PluginDevelopment_2.0](PluginDevelopment_2.0)
   * [Mailing List](https://lists.sourceforge.net/lists/listinfo/rapla-developers)
   * [License](GNU)
   * [FAQ](FAQ)
