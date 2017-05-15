@@ -226,3 +226,20 @@ Now you should have two applications running
 http://localhost:8051/
 
 http://localhost:8051/secondRapla/
+
+## Installing Rapla as a service under windows ##
+
+use the scripts in the service/bin folder
+
+to test rapla service:
+    TestWrapper.bat 
+
+to install rapla as a service
+    InstallTestWrapper-NT.bat 
+
+you can config the service in service/conf/wrapper.conf
+
+## Installing Rapla as a service under linux ##
+
+[[Installing rapla with Systemd|creating-a-service-with-systemd]]
+
