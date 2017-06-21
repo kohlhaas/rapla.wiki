@@ -241,5 +241,5 @@ you can config the service in service/conf/wrapper.conf
 
 ## Installing Rapla as a service under linux ##
 
-[[Installing rapla with Systemd|creating-a-service-with-systemd]]
+[[Installing rapla with Systemd|creating-a-linux-service-with-systemd]]
 
