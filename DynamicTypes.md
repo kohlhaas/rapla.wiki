@@ -22,7 +22,7 @@ To create new rooms, right-click and choose new **"room"** in the menu. You can 
 
 ## Adding a category-attribute to the resource-type **"room"** ##
 
-We now want to assign the rooms to the departments they belong to. We do this by adding an attribute of type **"category"**. But before that, we need to enter our department categories in the [category-view|Categories]. Create a new category with the name **"departments"** and add three sub-categories **"Department A"**, **"Department B"** and **"Department C"***.
+We now want to assign the rooms to the departments they belong to. We do this by adding an attribute of type **"category"**. But before that, we need to enter our department categories in the [category-view|Categories]. Create a new category with the name **"departments"** and add three sub-categories **"Department A"**, **"Department B"** and **"Department C"**.
 
 Save the categories and go back and edit the resource-type **"room"**. Add a third attribute with the name **"department"** and the type **"category"** and click on the **"root"** button. Now you can select the category that should be used as the root for this attribute. The sub-categories of the selected root represent all valid values for the attribute.
 
