@@ -32,11 +32,10 @@ to create conflicts for the resource.
 
 ### A complex example: ###
 
-**"permission 1"**: group **"G"** can book until the end of the year, but has to book at least 3 days before the resource is needed.<br>
+**"permission 1"**: group **"G"** can book until the end of the year, but has to book at least 3 days before the resource is needed.<br><br>
 **"permission 2"**: user **"U"** belonging to G is allowed to create conflicts (but only for the next year)<br>
 <br>
 So user **"U"** can book in this year at least 3 days before the event, but isn't allowed to create a conflict. He can, however create a conflict for events in the next year.(enough time to resolve the conflict)<br>
-<br>
 <br>
 <h2>Editing events</h2>
 
