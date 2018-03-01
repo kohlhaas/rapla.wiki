@@ -9,7 +9,7 @@ Categories cover both cases.
 
 ## Switching the root categories ##
 
-If you change a root category, Rapla tries to migrate the categories. It looks for the same keys. So before switching the root category try to change the key names so Rapla can find the same category in the new tree.
+If you change a root category, rapla tries to migrate the categories. It looks for the same keys. So before switching the root category try to change the key names so rapla can find the same category in the new tree.
 
 The following changes are supported:
 
