@@ -36,7 +36,7 @@ It started as simple room booking software at the [Institute of Computer Science
 
 ## Demo ##
 
-http://rapla-rapla.rhcloud.com/rapla
+https://rapla.org/rapla-demo/rapla/index
 
 admin (empty password)
 
