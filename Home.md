@@ -20,8 +20,9 @@ It started as simple room booking software at the [Institute of Computer Science
 ## Installation ##
   * Multi-user, multi-languages (6 at the moment)
   * Usable in client-server mode or as standalone application.
-  * Startable with webstart or as an applet (Java Plugin needed). No client installation necessary.
-  * Data stored in a file or one in a database ( MySQL, PostgreSQL or hsqldb)
+  * Startable with JRE 8 + Java Web Start (our reference is [IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/downloads/)). No client installation necessary.
+  * Data stored in a file or in a database ( MySQL, PostgreSQL or hsqldb)
+
 ## Developing ##
   * Plugin architecture (with currently a dozen plugins available)
 
@@ -29,7 +30,7 @@ It started as simple room booking software at the [Institute of Computer Science
 ## Supported platforms: ##
 
   * Linux
-  * Windows XP,7,8,10
+  * Windows 7, 8, 10, 11
   * MacOS X
 
 
