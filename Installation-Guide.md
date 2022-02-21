@@ -9,7 +9,7 @@ The client side of Rapla itself does not require any installation at all, Rapla-
 **[IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes)**
 
 Although being terminated from Oracle, nowadays it's **[IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/)** which gives us excellent support for the client side of Java technology. IBM Semeru Runtimes are free production-ready binaries built with the OpenJDK class libraries, Eclipse OpenJ9 JVM and IcedTea-Web.
-Security patches for JAVA 8 (LTS) with Web Start are expected to be provided until **May 2026** as stated from IBM on their **[Semeru Lifecycle](https://www.ibm.com/support/pages/semeru-runtimes-support#lifecycle)** page  (last checked February 2022).
+Security patches for JAVA 8 (LTS) with Web Start are expected to be provided until **May 2026** as stated from IBM on their **[Semeru Lifecycle](https://www.ibm.com/support/pages/semeru-runtimes-support#lifecycle)** page  (last checked February 2022). We recommend using IBM Semeru.
 
 **[Openwebstart.com](https://openwebstart.com)**
 
