@@ -1,3 +1,1 @@
-coming soon :) 
-
-But: Rest assured, it's no big deal.
+Rest assured, it's no big deal. More to come soon ...
