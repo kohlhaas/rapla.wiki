@@ -10,7 +10,7 @@
     * [EmailNotificationInstallation](EmailNotificationInstallation)
     * [LDAPAuthentication](LDAPAuthentication)
     * [XMLPHPextension](XMLPHPextension)
-  * [User Documentation (english)](UserDocumentationEn)
+  **[User Documentation (english)](UserDocumentationEn)**
     * [Events/Resources](EventsResources)
     * [MainView](MainView)
     * [Conflicts](Conflicts)
