@@ -11,9 +11,8 @@ Here's a summary of the most important changes:
 
 ## Admin changes: ##
 
-
   * Rapla comes in a war. That means its easy to deploy and upgrade in a web container. That also means the data shouldn't be stored in the WEB-INF directory any more. It would be deleted by the next update. Data configuration is now done in the container via jndi. Look into contexts/rapla.xml for the jetty configuration.
-  * raplaserver.xconf is inside the war and shouldn't be toched by the admin. All configuration should be done in contexts/rapla.xml
+  * raplaserver.xconf is inside the war and shouldn't be touched by the admin. All configuration should be done in contexts/rapla.xml
   * Logging is done via logback. All logging including jetty and ical4j will be done under the logs folder in the main distribution folder. The configuration file resides in resources/logback.xml
   * If you use mysql, postgres or hsqldb you don't need to create the database schema, you just need to create a database (not necessary with hsqldb) and rapla will create or upgrade the tables. We recommend exporting the data before upgrading to 1.7 . Drop the database and let Rapla create a fresh database, because some table types have changed to support large data sets. The database layer in Rapla will be tested against mysql, postgres and hsqldb for each release. Other databases will not be officialy supported by the rapla team unless someone volunteers todo so.
 
