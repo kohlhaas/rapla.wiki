@@ -4,7 +4,7 @@
     * [Upgrading to 1.8](Upgrading-To-1_8)
     * [Upgrading to 2.x](Upgrading-To-2_x)
     * [TestingTheSimpsons](TestingTheSimpsons)
-    * [ServerInstallation](ServerInstallation)
+    * [ServerInstallation](Server-Installation)
     * [DatabaseInstallation](DatabaseInstallation)
     * [HtmlCalendarInstallation](HtmlCalendarInstallation)
     * [EmailNotificationInstallation](EmailNotificationInstallation)
