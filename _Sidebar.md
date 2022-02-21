@@ -1,5 +1,5 @@
   * [Home](Home)
-  * [Installation](Installation)
+  * [Installation](Installation-Guide)
     * [Upgrading to 1.7](UpgradingTo1_7)
     * [Upgrading to 1.8](Upgrading-To-1_8)
     * [Upgrading to 2.x](Upgrading-To-2_x)
