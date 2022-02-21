@@ -1,6 +1,6 @@
 # Making rapla ready for the multiuser scenario #
 
-This installation is for the 1.8 version of Rapla for older Versions see the README-Server.txt file in the distribution folder of the Rapla application.
+This installation is for Rapla 2. For older Versions see the README-Server.txt file in the distribution folder of the Rapla application.
 
 ## The Client/Server Mode ##
 
@@ -9,22 +9,22 @@ Download the binary-distribution or build one with [BuildGuide](BuildGuide)
 
 You can start it with:
 ```
-raplaserver.bat (Windows)
 raplaserver.sh run (Unix)
+raplaserver.bat (Windows)
 ```
 
-If you want to install Rapla-Server as a SERVICE on Win NT/2000/XP/Vista/7 or linux
+If you want to install Rapla-Server as a _service_ on Linux or Windows Server (or Windows 8/10/11)
 use the scripts in the service/bin folder to test/install/uninstall rapla as a service.
 
 You can also try the script `service/bin/TestWrapper` instead of raplaserver if it fails because java command is not found.
 
 With a running server point your browser to
-http://localhost:8051
+`http://localhost:8051`
 
 You should see the rapla welcome screen. Click on start with webstart
 and the webstart client should launch. If not launched automatically,
 you should choose the webstart program from your
-java installation (e.g. C:\Program Files (x86)\Java\jre7\bin\javaws.exe under Windows).
+java installation (e.g. C:\Program Files\Semeru-Java\jre8\bin\javaws.exe under Windows).
 
 You can login with username "admin" and empty password
 
