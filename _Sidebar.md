@@ -2,7 +2,7 @@
   * [Installation](Installation)
     * [Upgrading to 1.7](UpgradingTo1_7)
     * [Upgrading to 1.8](UpgradingTo1_8)
-    * [Upgrading to 2.x](UpgradingTo2_x)
+    * [Upgradingto2.x](UpgradingTo2_x)
     * [TestingTheSimpsons](TestingTheSimpsons)
     * [ServerInstallation](ServerInstallation)
     * [DatabaseInstallation](DatabaseInstallation)
