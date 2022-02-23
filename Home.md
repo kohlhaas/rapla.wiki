@@ -19,7 +19,7 @@ It started as simple room booking software at the [Institute of Computer Science
 
 ## Installation ##
   * Multi-user, multi-languages (6 at the moment)
-  * Usable in client-server mode or as standalone application.
+  * Usable as a standalone application or in client-server mode.
   * Startable with JRE 8 + Java Web Start (our reference is [IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/)). No client installation necessary.
   * Data stored in a file or in a database ( MySQL, PostgreSQL or hsqldb)
 
