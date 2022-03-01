@@ -15,35 +15,30 @@ and read the [CheckingOutRapla](CheckingOutRapla).
 
 ## 2. Build Rapla: ##
 
-We use the ant tool for our build process. Ant is the java-equivalent to make.
+Since 2016 we use Apache Maven for the build process.
+Apache Maven is a software project management and comprehension tool.
+Based on the concept of a project object model (POM), Maven can manage a project's build,
+reporting and documentation from a central piece of information (pom.xml).
+
+So all you need to build Rapla from source is a **JDK 8** plus **Maven**.
+**Git** would be nice, but is not necessary. However, if you would have fun with
+the compilation thingies, it's best to work with an IDE, like IntelliJ IDEA.
+
+We assume that you have worked with Maven before. If not, it's best to use the binary
+files we already have provided for you. Or ask one of your colleges
+in the IT, because Maven is THE Build Tool nowadays. Ant is old (but good) and our new
+"kid in town" Gradle is good as well, but not so widespread - as the time of this writing.
+
+So many of the lifecycles can easily be called:
+
+* **clean**: cleans up
+* **validate**: validate the project is correct and all necessary information is available
+* **compile**: compile the source code
+* **test**: test the compiled source code using a suitable unit testing framework. These tests should not require the code be packaged or deployed
+* **package**: take the compiled code and package it in its distributable format, such as a JAR.
+* **verify**: run any checks to verify the package is valid and meets quality criteria
+* **install**: install the package into the local repository, for use as a dependency in other projects locally
+
+and `mvn validate` and then `mvn package` will produce your new rapla.
 
 
-Use the following batch files to start the ant.jar included with
-the rapla source distribution.
-
-build.sh (Linux/Unix)
-
-build.bat  (Win)
-
-
-Calling build with no arguments will create a Binary-Distribution
-in the sub-folder dist. There you will find the scripts to start rapla. (see [Installation](Installation))
-
-
-You can call build with different arguments:
-
-|argument   |description    |
-|:----------|:--------------|
-| choose-target (default)| Executes the target specified in build.properties. Default is dist-bin. |
-| dist-bin   | Creates a new Binary-Distribution in the folder dist |
-| build      | Builds a new rapla.jar and rapla-client.jar and rapla.war in the build sub-folder |
-| clean      | Deletes the build sub-folder    |
-| clean-dist | Deletes the dist sub-folder   |
-| javadocs   | create the Javadoc in the build sub-folder |
-
-
-Pass the target as a parameter to ant e.g. `build.sh dist-bin`
-
-You can also change the target in `build.properties` so you dont't have to pass any parameter to ant at all (since version 0.10.0). `build.properties` will be created from `build.properties.template` when you call `build` the first time.
-
-For a complete list of all targets use the -projecthelp option
