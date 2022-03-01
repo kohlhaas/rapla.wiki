@@ -21,7 +21,7 @@ Based on the concept of a project object model (POM), Maven can manage a project
 reporting and documentation from a central piece of information (pom.xml).
 
 So all you need to build Rapla from source is a **JDK 8** plus **Maven**.
-**Git** would be nice, but is not necessary. However, if you would have fun with
+**Git** would be nice, but is not necessary. However, if you want to have fun with
 the compilation thingies, it's best to work with an IDE, like IntelliJ IDEA.
 
 We assume that you have worked with Maven before. If not, it's best to use the binary
