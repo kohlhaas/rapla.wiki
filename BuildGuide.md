@@ -38,7 +38,3 @@ So many of the lifecycles can easily be called:
 * **package**: take the compiled code and package it in its distributable format, such as a JAR.
 * **verify**: run any checks to verify the package is valid and meets quality criteria
 * **install**: install the package into the local repository, for use as a dependency in other projects locally
-
-and `mvn validate` and then `mvn package` will produce your new rapla.
-
-
