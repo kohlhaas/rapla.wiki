@@ -20,8 +20,7 @@ Apache Maven is a software project management and comprehension tool.
 Based on the concept of a project object model (POM), Maven can manage a project's build,
 reporting and documentation from a central piece of information (pom.xml).
 
-So all you need to build Rapla from source is a **JDK 8** plus **Maven**.
-**Git** would be nice, but is not necessary. However, if you want to have fun with
+So all you need to build Rapla from source is a **JDK 8** plus **Maven**. However, if you want to have fun with
 the compilation thingies, it's best to work with an IDE, like [JetBrains IntelliJ IDEA](https://github.com/rapla/rapla/wiki/BuildingRaplaWithIntellij).
 
 We assume that you have worked with Maven before. If not, it's best to use the binary
