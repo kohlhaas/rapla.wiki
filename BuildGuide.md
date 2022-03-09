@@ -1,4 +1,4 @@
-# This README is for building rapla from source #
+# This README is for building Rapla 2 from source #
 
 
 ## 1. Get the source: ##
@@ -15,7 +15,7 @@ and read the [CheckingOutRapla](CheckingOutRapla).
 
 ## 2. Build Rapla: ##
 
-Since 2016 we use Apache Maven for the build process.
+With Rapla 2 we introduced Apache Maven for the build process.
 Apache Maven is a software project management and comprehension tool.
 Based on the concept of a project object model (POM), Maven can manage a project's build,
 reporting and documentation from a central piece of information (pom.xml).
