@@ -53,7 +53,7 @@ Rapla Server should run on all platforms - as long as Jetty runs, or Apache Tomc
 # Demo
 
 * https://rapla.org/rapla-demo/rapla/index
-* https://rapla-campus.dhbw-karlsruhe.de/rapla
+* http://rapla-campus.dhbw-karlsruhe.de/rapla:8051
 
 admin (empty password)
 
