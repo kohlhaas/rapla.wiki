@@ -9,7 +9,7 @@ Some Logins for the [ServerInstallation](ServerInstallation) are (The empty-logi
 |User:   |Password:|Roles:|
 |:-------|:--------|:-----|
 |lisa    |lisa      |      |
-|admin   |donut     |      |
+|admin   |          |(Admin)|
 |homer   |duffs     |(Admin)|
 |skinner |edna      |      |
 |monty   |money     |(Admin)|
