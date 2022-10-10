@@ -1,3 +1,4 @@
+# Rapla
 Rapla is a flexible multi-user resource and event management system. The primary target of the program was universities. It allows coordination between the lectures and the administration.
 
 It started as simple room booking software at the [Institute of Computer Science](http://www.informatik.uni-bonn.de/) in Bonn in 2000. It has evolved in more than 21 years into a fully configurable, flexible multi-user framework for event and resource management.
@@ -49,8 +50,19 @@ Rapla Server should run on all platforms - as long as Jetty runs, or Apache Tomc
 
 # Demo
 
-* https://rapla.org/rapla-demo/rapla/index
-* http://rapla-campus.dhbw-karlsruhe.de:8053/rapla_b/index
+* https://rapla.org/rapla-demo/rapla/index (admin and empty password)
+* https://rapla-campus.dhbw-karlsruhe.de/rapla_a (admin and empty password)
+* https://rapla-campus.dhbw-karlsruhe.de/rapla_b (admin and empty password)
+* https://rapla-campus.dhbw-karlsruhe.de/rapla_c (Simpsons Accounts - see table below)
 
-admin (empty password)
+|User:   |Password:|Roles:|
+|:-------|:--------|:-----|
+|lisa    |lisa      |      |
+|admin   |donut     |      |
+|homer   |duffs     |(Admin)|
+|skinner |edna      |      |
+|monty   |money     |(Admin)|
+|abe     |matlock   |      |
 
+The rapla-campus installations (act. it's just one jetty, with several installations) get a reset every day at 11pm. So feel free, and play around!
+Although these are Rapla2 installations, they do not run with Java 11 and openwebstart.com. So you have to prepare your PC (the client) according the description here for **Java 8** and the installation files from **IBM Semeru Site** via https://developer.ibm.com/languages/java/semeru-runtimes/downloads/   
