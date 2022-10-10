@@ -58,7 +58,7 @@ Rapla Server should run on all platforms - as long as Jetty runs, or Apache Tomc
 |User:   |Password:|Roles:|
 |:-------|:--------|:-----|
 |lisa    |lisa      |      |
-|admin   |donut     |      |
+|admin   |          |      |
 |homer   |duffs     |(Admin)|
 |skinner |edna      |      |
 |monty   |money     |(Admin)|
