@@ -1,10 +1,7 @@
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=qHbeIQhRYGA' target='_blank'><img src='http://img.youtube.com/vi/qHbeIQhRYGA/0.jpg' width='425' height=344 /></a>
-
 Rapla is a flexible multi-user resource and event management system. The primary target of the program was universities. It allows coordination between the lectures and the administration.
 
 It started as simple room booking software at the [Institute of Computer Science](http://www.informatik.uni-bonn.de/) in Bonn in 2000. It has evolved in more than 21 years into a fully configurable, flexible multi-user framework for event and resource management.
 
-And although the video above is nine years old, many aspects are still valid - or even better. Yes, there are things that get better and better with time... but seriously - we are working hard and will produce a new video.
 
 # Rapla Features
 
