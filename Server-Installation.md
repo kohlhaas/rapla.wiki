@@ -26,7 +26,7 @@ and the webstart client should launch. If not launched automatically,
 you should choose the webstart program from your
 java installation (search for `javaws.exe` under Windows).
 
-You can start Rapla without browser by directly calling the .jnlp file via `javaws http://localhost:8051/rapla/raplaclient.jnlp`
+You can start Rapla client without browser by directly calling the .jnlp file via `javaws http://localhost:8051/rapla/raplaclient.jnlp`
 
 You can login with username "admin" and empty password
 
