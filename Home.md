@@ -23,9 +23,9 @@ It started as simple room booking software at the [Institute of Computer Science
 
 
 ## Installation
-  * Multi-user, multi-languages (6 at the moment)
+  * Multi-user, multi-languages (8 at the moment)
   * Usable as a standalone application or in client-server mode.
-  * Startable with JRE 8 + Java Web Start (our reference is [IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/)). No client installation necessary.
+  * Startable with JRE 8 + Java Web Start (our reference is [IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/)). No client installation of Rapla necessary. With Rapla2 (since V2.01) it works with Java 11 Webstart as provided from openwebstart.com
   * Data stored in a file or in a database ( MySQL, PostgreSQL or hsqldb)
 
 ## Developing
@@ -36,7 +36,7 @@ It started as simple room booking software at the [Institute of Computer Science
 # Supported platforms
 
 ## Rapla Client
-Rapla Client should run on **all GUI** plattforms (Linux, Windows, MacOS X) 👍  -  as long as **Java 8** and **Java Web Start** is available (eg. [IBM Semeru Runtimes](https://developer.ibm.com/languages/java/semeru-runtimes/))
+Rapla Client should run on **all GUI** plattforms (Linux, Windows, MacOS X) 👍  -  as long as **Java 8** and **Java Web Start** is available (eg. [IBM Semeru Runtimes](https://developer.ibm.com/languages/java/semeru-runtimes/)). Rapla2 works with Java8 and Java Web Start and with Java11 and openwebstart technology as provided by [Karakun](https://openwebstart.com/).
 
 ## Rapla Server
 Rapla Server should run on all platforms - as long as Jetty runs, or Apache Tomcat or any other container for Jakarta Servlets and JSP 
@@ -48,7 +48,7 @@ Rapla Server should run on all platforms - as long as Jetty runs, or Apache Tomc
 
 
 
-# Demo
+# Demo with Rapla2 (Snapshots)
 
 * https://rapla.org/rapla-demo/rapla/index (admin and empty password)
 * https://rapla-campus.dhbw-karlsruhe.de/rapla_a (admin and empty password)
@@ -65,4 +65,4 @@ Rapla Server should run on all platforms - as long as Jetty runs, or Apache Tomc
 |abe     |matlock   |      |
 
 The rapla-campus installations (act. it's just one jetty, with several installations) get a reset every day at 11pm. So feel free, and play around!
-Although these are Rapla2 installations, they do not run with Java 11 and openwebstart.com. So you have to prepare your PC (the client) according the description here for **Java 8** and the installation files from **IBM Semeru Site** via https://developer.ibm.com/languages/java/semeru-runtimes/downloads/   
+   
