@@ -21,14 +21,16 @@ You can also try the script `service/bin/TestWrapper` instead of raplaserver if 
 With a running server point your browser to
 `http://localhost:8051`
 
-You should see the rapla welcome screen. Click on start with webstart
+You should see the rapla welcome screen. Click on _Start with Webstart_
 and the webstart client should launch. If not launched automatically,
 you should choose the webstart program from your
-java installation (e.g. C:\Program Files\Semeru-Java\jre8\bin\javaws.exe under Windows).
+java installation (search for `javaws.exe` under Windows).
+
+You can start Rapla without browser by directly calling the .jnlp file via `javaws http://localhost:8051/rapla/raplaclient.jnlp`
 
 You can login with username "admin" and empty password
 
-Thats it.
+That's it.
 
 ## Configuring SSL with jetty ##
 
