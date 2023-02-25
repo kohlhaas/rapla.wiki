@@ -6,7 +6,7 @@ It started as simple room booking software at the [Institute of Computer Science
 
 <img src="http://82.165.167.200/r2/r2_main-week-view.JPG" height="500" alt="Main Window" />
 
-Watch some Rapla2 - Admin and introduction videos on [Youtube](https://www.youtube.com/@rapla[Youtube](https://www.youtube.com/@rapla2)2).
+Watch some Rapla2 - Admin and introduction videos on [Youtube](https://www.youtube.com/@rapla2).
 
 # Rapla Features
 
