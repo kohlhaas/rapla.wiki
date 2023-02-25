@@ -1,8 +1,12 @@
 # Rapla
-Rapla is a flexible multi-user resource and event management system. The primary target of the program was universities. It allows coordination between the lectures and the administration.
 
-It started as simple room booking software at the [Institute of Computer Science](http://www.informatik.uni-bonn.de/) in Bonn in 2000. It has evolved in more than 21 years into a fully configurable, flexible multi-user framework for event and resource management.
+Rapla is a flexible multi-user resource and event planning system. The primary target of the program was universities. It allows coordination between the lectures and the administration.
 
+It started as simple room booking software at the [Institute of Computer Science](http://www.informatik.uni-bonn.de/) in Bonn in 2000. It has evolved in more than 22 years into a fully configurable, flexible multi-user framework for resource and event management and is now not only used at universities, colleges and polytechnics but also used for operating theatre planning, in gyms, Corona vaccination centres, in hospitals and many more.
+
+<img src="http://82.165.167.200/r2/r2_main-week-view.JPG" height="500" alt="Main Window" />
+
+Watch some Rapla2 - Admin and introduction videos on [Youtube](https://www.youtube.com/@rapla[Youtube](https://www.youtube.com/@rapla2)2).
 
 # Rapla Features
 
