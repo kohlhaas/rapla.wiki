@@ -54,19 +54,30 @@ Rapla Server should run on all platforms - as long as Jetty runs, or Apache Tomc
 
 # Demo with Rapla2 (Snapshots)
 
-* https://rapla.org/rapla-demo/rapla/index (admin and empty password)
-* https://rapla-campus.dhbw-karlsruhe.de/rapla_a (admin and empty password)
-* https://rapla-campus.dhbw-karlsruhe.de/rapla_b (admin and empty password)
-* https://rapla-campus.dhbw-karlsruhe.de/rapla_c (Simpsons Accounts - see table below)
+To all environments you can login with the user `admin` and empty password.
 
-|User:   |Password:|Roles:|
-|:-------|:--------|:-----|
-|lisa    |lisa      |      |
-|admin   |          |      |
-|homer   |duffs     |(Admin)|
-|skinner |edna      |      |
-|monty   |money     |(Admin)|
-|abe     |matlock   |      |
+* https://rapla.org/rapla-demo/rapla/index
+* https://rapla-campus.dhbw-karlsruhe.de/rapla_a
+  rapla_a is an empty installation, with two resource-types and just one resource (because every event needs at least one resource)
+* https://rapla-campus.dhbw-karlsruhe.de/rapla_b
+  rapla_b is the situation with a few users (the engl. user `maude`, the german user `peter` and the french user `marie-pauline`, all with empty password) resources and two event-types (lecture and examination). The following two YT-Videos show you the way from 0 to the situation here.
 
-The rapla-campus installations (act. it's just one jetty, with several installations) get a reset every day at 11pm. So feel free, and play around!
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=iYFvtx424yo
+" target="_blank"><img src="http://img.youtube.com/vi/iYFvtx424yo/0.jpg" 
+alt="Rapla2: Foundations for Admins" width="240" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=MOJrO4jcwmg
+" target="_blank"><img src="http://img.youtube.com/vi/MOJrO4jcwmg/0.jpg" 
+alt="Rapla2: Foundations for Admins" width="240" /></a>
+
+* https://rapla-campus.dhbw-karlsruhe.de/rapla_c
+  rapla_c is an example of a configured Rapla2 with two institiutes and users who do the planning job for the institutes (`marie` (with an m) for the *m*ath-institute, `peter` (with an p) is the planning person in the physics-institute and `marie-pauline` does the planning for both institutes). The following two YT-Videos guide you the way in 15 minutes from situation rapla_b to the situation here.
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=n-hjzMIi_m4
+" target="_blank"><img src="http://img.youtube.com/vi/n-hjzMIi_m4/0.jpg" 
+alt="Rapla2: Permissions on event-types" width="240" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Cd3DsNuKwoI
+" target="_blank"><img src="http://img.youtube.com/vi/Cd3DsNuKwoI/0.jpg" 
+alt="Rapla2: Planning with templates" width="240" /></a>
+
+The rapla-campus installations (act. it's just one jetty, with several installations) get a **reset every day at 11pm, CET**. So feel free, and play around!
    
