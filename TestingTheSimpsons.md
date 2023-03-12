@@ -1,8 +1,8 @@
 If you want to try out the simpsons-sample
-copy simpsons-data.xml over existing data.xml
+copy simpsons_data.xml over existing data.xml
 
 Download the
-[simpsons-data.xml](https://rapla.googlecode.com/svn/wiki/files/simpsons-data.xml)
+[simpsons_data.xml](https://github.com/rapla/rapla/tree/master/src/main/java/org/rapla/examples/simpsons_data.xml)
 
 Some Logins for the [ServerInstallation](ServerInstallation) are (The empty-login also works)
 
@@ -15,6 +15,6 @@ Some Logins for the [ServerInstallation](ServerInstallation) are (The empty-logi
 |monty   |money     |(Admin)|
 |abe     |matlock   |      |
 
-There are also some other example installations look into
+There is an other example data.xml particulary for the use at universities.
 
-  * [school.xml for a simple school timetable](https://rapla.googlecode.com/svn/wiki/files/school.xml)
+  * [campus_data.xml](https://github.com/rapla/rapla/tree/master/src/main/java/org/rapla/examples/campus_data.xml) for a simple university situation acc. to these [Youtube-Videos](https://www.youtube.com/@rapla2). Login with "admin", "maude", "peter" or "marie-pauline", all with empty passwords.
