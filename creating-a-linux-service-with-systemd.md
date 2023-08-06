@@ -21,7 +21,7 @@ you can change installation folder by just replacing all /opt/rapla occurances i
 ### 3. Download and unzip rapla 
 You can do both with the follwing command
 
-    sudo wget https://sourceforge.net/projects/rapla/files/Rapla/1.8.6/rapla-binary-1.8.6.tar.gz -O - | tar -xz -C /opt/rapla --strip-components=1
+    sudo wget https://sourceforge.net/projects/rapla/files/Rapla/1.8.6/rapla-binary-1.8.6.tar.gz -O - | sudo tar -xz -C /opt/rapla
 
 ### 4. Check rapla installation
 
