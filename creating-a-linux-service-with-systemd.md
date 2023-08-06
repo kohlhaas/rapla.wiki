@@ -46,7 +46,7 @@ login to rapla via the website and change the password.
 ### 7. Secure rapla files
     sudo chown -R root:rapla /opt/rapla;sudo chmod -R 750 /opt/rapla;sudo chmod -R 771 /opt/rapla/logs/;sudo chmod -R 770 /opt/rapla/data/;sudo chmod 755 /opt/rapla
 ### 8. Create service
-    sudo vi /etc/systemd/system/rapla.service
+sudo vi /etc/systemd/system/rapla.service
 
     [Unit]
     Description=Rapla Service
