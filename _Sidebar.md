@@ -5,6 +5,7 @@
     * [Upgrading to 1.7](Upgrading-To-1_7)
     * [TestingTheSimpsons](TestingTheSimpsons)
     * [ServerInstallation](Server-Installation)
+    * [Create a Linux Service](creating-a-linux-service-with-systemd)
     * [DatabaseInstallation](DatabaseInstallation)
     * [HtmlCalendarInstallation](HtmlCalendarInstallation)
     * [EmailNotificationInstallation](EmailNotificationInstallation)
