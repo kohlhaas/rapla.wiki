@@ -29,7 +29,7 @@ Watch some Rapla2 - Admin and introduction videos on [Youtube](https://www.youtu
 ## Installation
   * Multi-user, multi-languages (8 at the moment)
   * Usable as a standalone application or in client-server mode.
-  * Startable with JRE 8 + Java Web Start (our reference is [IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/)). No client installation of Rapla necessary. With Rapla2 (since V2.01) it works with Java 11 Webstart as provided from openwebstart.com
+  * Client: Runs with JRE8 + Java Web Start (our reference is [IBM Semeru](https://developer.ibm.com/languages/java/semeru-runtimes/)). No client installation of Rapla necessary. Since Rapla2 (since V2 RC1) it works also with Java11 and Java17 Webstart as provided from openwebstart.com
   * Data stored in a file or in a database ( MySQL, PostgreSQL or hsqldb)
 
 ## Developing
