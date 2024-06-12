@@ -1,4 +1,4 @@
-There is a possibility to access Rapla from another java application through the [Rapla-API](http://rapla.googlecode.com/svn/trunk/javadoc/index.html) and the Rapla facade. You find a sample that connects to a server in the source distribution under `src/org/rapla/examples/RaplaConnectorTest.java`
+There is a possibility to access Rapla from another java application through the Rapla-API (broken link removed) and the Rapla facade. You find a sample that connects to a server in the source distribution under `src/org/rapla/examples/RaplaConnectorTest.java`
 
 Make sure you have `rapla-{currentVersion}.jar` in your classpath. You may need to adjust the login and server settings.
 
