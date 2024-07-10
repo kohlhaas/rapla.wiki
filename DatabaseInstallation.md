@@ -129,7 +129,7 @@ and put it into your lib/ext directory .
 5) Now you need to change the database settings in contexts/rapla.xml\\
 Uncomment and edit the mysql settings and comment out the hsqldb settings
 ```
-   <New class="com.mysql.jdbc.jdbc2.optional.MysqlConnectionPoolDataSource">
+   <New class="com.mysql.cj.jdbc.MysqlConnectionPoolDataSource">
          <Set name="Url">jdbc:mysql://localhost/your_db_name</Set>
          <Set name="User">db_user</Set>
          <Set name="Password">your_pwd</Set>
