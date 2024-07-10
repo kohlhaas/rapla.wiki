@@ -30,7 +30,7 @@ is easy in rapla.
     <Arg type="boolean">true</Arg>
  </New>
 ```
-Change raplafile to rapladb.
+Change raplafile to rapladb (rapla 1.8) or jdbc/rapladb (rapla 2.0).
 
 2) Thats it! Start the server and the data in your data.xml will be imported. If you want to change the location of the database edit
 
@@ -42,17 +42,8 @@ Change raplafile to rapladb.
   </New>
 ```
 
-3) IMPORT: There are two commandline options that allow you import and export data from an to the data.xml later
+3) IMPORT: There is a commandline option that allow you to export data from an db to the data.xml later. Import from data.xml is automtaticaly when there is an empty database.
 
-on Windows:
-```
-raplaimport.bat 
-```
-on Linux:
-```
-raplaserver.sh import 
-```
-imports file from `source` (This is the file Operatator) into `dest` this is the sql operator.
 
 on Windows:
 ```
@@ -145,7 +136,7 @@ Uncomment and edit the mysql settings and comment out the hsqldb settings
    </New>
 ```
 
-6) Change the rapladatasource entry from raplafile to rapladb (see HSQLDB point 1)
+6) Change the rapladatasource entry from raplafile to rapladb or jdbc/rapladb (see HSQLDB point 1)
 
 7) initialization and import (see HSQLDB)
 
