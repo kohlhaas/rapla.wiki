@@ -16,13 +16,10 @@ access, all permissions will be checked and if one permission matches the access
 
 There are different access-levels, you can define for each permission:
 
-  * denied
   * can read
   * can allocate
   * can allocate and create conflicts
   * administrator rights
-
-Choose ''denied'' to prevent the listing of the resource/person in the left selection list of users and ''read'' to disallow booking of this resource/person to the affected users.
 
 If you choose ''can allocate'' or ''can allocate and create conflicts'' it is possible to
 specify absolute or relative booking-timeframes for the selected resource. You can, for example, prevent modifying appointments in the past, by setting the relative start-time to 0.
