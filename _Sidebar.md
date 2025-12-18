@@ -29,6 +29,7 @@
   * [Developers Guide](DevelopersGuide)
     * [CheckingOutRapla](CheckingOutRapla)
     * [BuildGuide](BuildGuide)
+    * [RunWithDocker](RunWithDocker)
     * [SignRapla](SignRapla)
     * [BuildingRaplaWithEclipse](BuildingRaplaWithEclipse)
     * [BuildingRaplaWithIntellij 2.0](BuildingRaplaWithIntellij)
