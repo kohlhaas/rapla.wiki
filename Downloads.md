@@ -1,7 +1,5 @@
-Find the latest stable version under
+# This page has moved
 
-http://sourceforge.net/projects/rapla/files/Rapla/1.8.2/
+**[Downloads](https://github.com/rapla/site/wiki/Downloads)**
 
-Find all versions of Rapla (including beta versions) here
-
-http://sourceforge.net/projects/rapla/files/Rapla/
+The Rapla wiki is now at [rapla/site wiki](https://github.com/rapla/site/wiki). This copy is read-only and no longer maintained.

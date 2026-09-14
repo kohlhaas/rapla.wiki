@@ -1,9 +1,5 @@
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=Lz_Wd8bQMPc' target='_blank'><img src='http://img.youtube.com/vi/Lz_Wd8bQMPc/0.jpg' width='425' height=344 /></a>
+# This page has moved
 
-## Rapla Dokumentation (deutsche Seite) ##
+**[UserDocumentationde](https://github.com/rapla/site/wiki/UserDocumentationde)**
 
-Sie finden eine ausführliche Einführungsdokumentation für Rapla 1.6.2 als PDF im [Rapla Handbuch](files/RaplaHandbuch.pdf)
-
-Es gibt einige [Tutorials](Tutorial) für häufige Aufgaben.
-
-Es gibt eine Beschreibung der [Hauptansicht](Hauptansicht)
+The Rapla wiki is now at [rapla/site wiki](https://github.com/rapla/site/wiki). This copy is read-only and no longer maintained.

@@ -1,6 +1,5 @@
-  * [Resource-, Person- and Eventtypes](DynamicTypes)
-  * [Categories](Categories)
-  * [PeriodSupport](PeriodSupport)
-  * [Permissions and groups](Permissions)
-  * [Changing resource- and event colors](ChangingResourceColors)
-  * [Configuring Tables](TableConfiguration)
+# This page has moved
+
+**[Administration](https://github.com/rapla/site/wiki/Administration)**
+
+The Rapla wiki is now at [rapla/site wiki](https://github.com/rapla/site/wiki). This copy is read-only and no longer maintained.

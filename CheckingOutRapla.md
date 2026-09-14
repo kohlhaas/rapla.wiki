@@ -1,12 +1,5 @@
-## Checkout information ##
+# This page has moved
 
-we changed from subversion to git, to use the enhanced clone and branch functionality of git. You can checkout the latest sources from.
+**[CheckingOutRapla](https://github.com/rapla/site/wiki/CheckingOutRapla)**
 
-http://github.com/rapla/rapla
-
-To use git in eclipse install the egit plugin. Note that the eclipse project name changed from Rapla to rapla.
-
-## More information ##
-
-  * Find an eclipse tutorial on http://eclipsesource.com/blogs/tutorials/egit-tutorial/
-  * or general git information under http://git-scm.com/book
+The Rapla wiki is now at [rapla/site wiki](https://github.com/rapla/site/wiki). This copy is read-only and no longer maintained.

@@ -1,8 +1,5 @@
-# Translating Rapla into another language #
+# This page has moved
 
-### You will need: ###
-  * an text-editor that understands utf-8, preferably an xml-editor.
-  * the source distribution. See [BuildGuide](BuildGuide)!
+**[TranslatingRapla](https://github.com/rapla/site/wiki/TranslatingRapla)**
 
-Open `src/org/rapla/RaplaResources.xml` (`src\org\rapla\RaplaResources.xml` under windows)
-in the text-editor. You will find all neccessary information there.
+The Rapla wiki is now at [rapla/site wiki](https://github.com/rapla/site/wiki). This copy is read-only and no longer maintained.

@@ -1,10 +1,5 @@
-Requirements:
-- Running Docker Engine
+# This page has moved
 
-The project folder already includes a `Dockerfile` and `docker-compose.yml`, so after cloning the repository and building the project you can directly call
-```
-docker build -t rapla .
-docker-compose down
-docker-compose up -d
-```
-The server is then available on `localhost:8051`.
+**[RunWithDocker](https://github.com/rapla/site/wiki/RunWithDocker)**
+
+The Rapla wiki is now at [rapla/site wiki](https://github.com/rapla/site/wiki). This copy is read-only and no longer maintained.
